@@ -1,0 +1,40 @@
+{
+    "version": "0.0.1",
+    "name": "pleets/laravel-discord-logger",
+    "description": "Send logs to a discord channel in Laravel",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Dario Rivera",
+            "email": "fermius.us@gmail.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Pleets\\Laravel\\DiscordLogger\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\Pleets\\Laravel\\DiscordLogger\\": "tests/"
+        }
+    },
+    "require": {
+        "php": ">=8.2",
+        "laravel/framework": ">=9.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": ">=7.0",
+        "squizlabs/php_codesniffer": "^4.0"
+    },
+    "scripts": {
+        "tests": "phpunit --stop-on-error --stop-on-failure --stop-on-risky --colors=always",
+        "tests:check": "@tests --testdox",
+        "tests:coverage:xml": "phpunit --stop-on-error --stop-on-failure --coverage-clover phpunit.coverage.xml",
+        "phpcs:check": "phpcs --colors -s",
+        "phpcs:fix": "phpcbf --colors -s",
+        "phpcs:check-summary": "phpcs --report=summary -p",
+        "phpcs:fix-summary": "phpcbf --report=summary -p"
+    }
+}
